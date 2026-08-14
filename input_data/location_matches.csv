@@ -1,0 +1,39 @@
+KAGGLE_LOC,SILO_LOC,BOM_LOC,REASON,CONFIDENCE
+Adelaide,ADELAIDE (KENT TOWN),ADELAIDE AIRPORT,User-confirmed: all Adelaide entries treated as an acceptable match. Airport picked over West Terrace (tied at 382 rows each) on data completeness -- 99.0% of feature values present vs. 88.6% for West Terrace.,high (user-confirmed)
+Albany,ALBANY AIRPORT COMPARISON,ALBANY AIRPORT,'Comparison' stations are typically a parallel QA instrument at the SAME physical site as the primary -- likely the same airport.,medium
+Albury,ALBURY AIRPORT,ALBURY AIRPORT,Exact match.,high
+AliceSprings,ALICE SPRINGS AIRPORT,ALICE SPRINGS AIRPORT,Exact match.,high
+Ballarat,BALLARAT AERODROME,BALLARAT AERODROME,Exact match.,high
+Bendigo,BENDIGO AIRPORT,BENDIGO AIRPORT,Exact match.,high
+Brisbane,BRISBANE AERO,BRISBANE AERO,Both 'BRISBANE' and 'BRISBANE AERO' are valid 3-way matches -- picked AERO as the standard primary reporting station.,high
+Cairns,CAIRNS AERO,CAIRNS AERO,"Your own example -- BOM also has CAIRNS RACECOURSE, but only AERO is in SILO too.",high
+Cobar,COBAR MO,COBAR MO,"BOM also has COBAR AIRPORT, but only MO overlaps with SILO.",high
+CoffsHarbour,COFFS HARBOUR MO,COFFS HARBOUR AIRPORT,User-confirmed: MO (in-town) vs Airport accepted as close enough despite being plausibly different physical sites.,medium (user-confirmed)
+Dartmoor,DARTMOOR,DARTMOOR,Exact match.,high
+Darwin,DARWIN AIRPORT,DARWIN AIRPORT,Exact match.,high
+GoldCoast,GOLD COAST SEAWAY,GOLD COAST SEAWAY,Exact match.,high
+Hobart,HOBART (ELLERSLIE ROAD),HOBART (ELLERSLIE ROAD),"User-confirmed: Ellerslie Road specifically, not the Airport variant.",high (user-confirmed)
+Katherine,TINDAL RAAF,TINDAL RAAF,"Geographic knowledge: RAAF Base Tindal IS Katherine, NT's station -- no site is literally named 'Katherine'.",high (geographic)
+Launceston,LAUNCESTON (TI TREE BEND),LAUNCESTON (TI TREE BEND),"BOM also has LAUNCESTON AIRPORT, but only Ti Tree Bend overlaps with SILO.",high
+Melbourne,MELBOURNE REGIONAL OFFICE,MELBOURNE (OLYMPIC PARK),"User-confirmed: two different non-airport sites accepted as a pair, keeping this distinct from MelbourneAirport's own match.",medium (user-confirmed)
+MelbourneAirport,MELBOURNE AIRPORT,MELBOURNE AIRPORT,Exact match.,high
+Mildura,MILDURA AIRPORT,MILDURA AIRPORT,Exact match.,high
+Moree,MOREE AERO,MOREE AERO,Exact match.,high
+MountGambier,MOUNT GAMBIER AERO,MOUNT GAMBIER AERO,Exact match.,high
+Nhil,NHILL AERODROME,NHILL AERODROME,Kaggle spells the town with one L; the real town and BOM station are both 'Nhill'. Known dataset quirk.,high (spelling quirk)
+Nuriootpa,NURIOOTPA PIRSA,NURIOOTPA PIRSA,Exact match.,high
+PearceRAAF,PEARCE RAAF,PEARCE RAAF,Exact match.,high
+Perth,PERTH METRO,PERTH METRO,"BOM has 3 PERTH AIRPORT variants too, but only METRO overlaps with SILO -- clean, same pattern as Cairns.",high
+Portland,PORTLAND AIRPORT,PORTLAND AIRPORT,Exact match.,high
+Richmond,RICHMOND RAAF,RICHMOND RAAF,"Both RICHMOND AIRPORT and RICHMOND RAAF are valid 3-way matches -- picked RAAF as the longer-running historical BOM site, but this is a genuine judgment call.",medium
+Sale,EAST SALE,EAST SALE AIRPORT,"No exact overlap, but 'East Sale' IS the RAAF base/airport at Sale under both namings -- fairly confident same site.",medium-high
+Sydney,SYDNEY (OBSERVATORY HILL),SYDNEY (OBSERVATORY HILL),"Exact match, and correctly distinct from SydneyAirport's own match below.",high
+SydneyAirport,SYDNEY AIRPORT AMO,SYDNEY AIRPORT AMO,Exact match.,high
+Townsville,TOWNSVILLE AERO,TOWNSVILLE AERO,"BOM also has 2 Defence-site variants, but only AERO overlaps with SILO.",high
+Uluru,YULARA AIRPORT,YULARA AIRPORT,Geographic knowledge: no site is literally named Uluru; Yulara is the resort town/airport serving it.,high (geographic)
+WaggaWagga,WAGGA WAGGA AMO,WAGGA WAGGA AMO,Exact match.,high
+Watsonia,VIEWBANK,VIEWBANK,Geographic knowledge: Watsonia is a Melbourne suburb; BOM's nearest official site (and the Bureau's own research site) is at neighbouring Viewbank.,high (geographic)
+Williamtown,WILLIAMTOWN RAAF,WILLIAMTOWN RAAF,Exact match -- this is also Newcastle's real airport (see Newcastle note).,high
+Witchcliffe,WITCHCLIFFE,WITCHCLIFFE WEST,"No exact overlap -- small town, plausibly the same or an adjacent site under a 'WEST' qualifier.",medium
+Wollongong,ALBION PARK (SHELLHARBOUR AIRPORT),ALBION PARK (SHELLHARBOUR AIRPORT),User-confirmed: BOM's regional airport (historically 'Wollongong Airport') accepted as the match via geographic inference.,medium (user-confirmed)
+Woomera,WOOMERA AERODROME,WOOMERA AERODROME,Exact match.,high
