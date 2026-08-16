@@ -12,8 +12,35 @@ whether it generalizes beyond its training source.
   `BCEWithLogitsLoss`
 - **scikit-learn** — evaluation metrics (recall, precision, ROC-AUC, confusion matrix)
 - **pandas / numpy** — data cleaning, feature engineering
-- **matplotlib / seaborn** — visualizations
+- **matplotlib / seaborn** — visualizations, including feature coverage and distribution
+  analysis during exploration
 - **TensorBoard** — training/test loss tracking
+- **Jupyter** — exploration and modeling notebooks (early exploration was prototyped on
+  Google Colab before moving to a local `uv`-managed environment)
+
+## Data Cleaning & Exploration
+See [`data_cleaning_and_analysis.ipynb`](data_cleaning_and_analysis.ipynb). Before modeling,
+the raw Kaggle, BOM, and SILO extracts were explored to understand coverage and shape:
+- Parsed and typed the `DATE` column and coerced all weather fields to numeric, filtering
+  the usable date range.
+- Corrected records where `MAX_T_C` and `MIN_T_C` were swapped by reassigning the higher
+  and lower values.
+- Checked null counts per column — `SUN_HRS` was missing in ~39% of rows and was dropped as
+  a feature.
+- Visualized feature coverage by location and month as a heatmap to spot gaps in the time
+  series across stations.
+- Plotted raw feature distributions to check skew, which showed `RAIN_MM` was heavily
+  right-skewed and needed a log transform before z-score normalization.
+- Re-plotted distributions after `log1p` + z-score normalization to confirm the transform
+  reduced skew.
+
+<p align="center">
+  <img src="assets/feature_coverage_heatmap.png" width="90%" />
+</p>
+<p align="center">
+  <img src="assets/raw_feature_distributions.png" width="45%" />
+  <img src="assets/normalized_feature_distributions.png" width="45%" />
+</p>
 
 ## Approach
 - Features: max/min temperature, rainfall (log-transformed), 9am/3pm humidity, cyclic
