@@ -1,10 +1,10 @@
 # Rain Tomorrow — Logistic Regression
 
 ## Purpose
-Predicts whether it will rain tomorrow at an Australian weather station, using same-day
-weather observations. The model is trained on a Kaggle historical weather dataset and then
-validated on an independent dataset from Australia's Bureau of Meteorology (BOM) to check
-whether it generalizes beyond its training source.
+Predicts whether it will rain tomorrow at an Australian weather station, using the previous
+day's weather observations. The model is trained on a Kaggle historical weather dataset and
+then validated on an independent dataset from Australia's Bureau of Meteorology (BOM) to
+check whether it generalizes beyond its training source.
 
 ## Technical Stack
 - **Python 3.12**, managed with [uv](https://docs.astral.sh/uv/)
